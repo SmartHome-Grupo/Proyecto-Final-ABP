@@ -1,4 +1,5 @@
 <img width="938" height="902" alt="Image" src="https://github.com/user-attachments/assets/fa54a3f7-bd1f-4750-9d1b-44fc747911ca" />
+
 ## Justificación del diagrama de clases
 
 El diagrama de clases adjunto representa la estructura del sistema bajo un enfoque de Programación Orientada a Objetos, mostrando las clases que lo componen junto con sus atributos y métodos, así también como las relaciones que existen entre ellas.
