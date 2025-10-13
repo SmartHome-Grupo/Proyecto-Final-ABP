@@ -1,35 +1,32 @@
+# Proyecto Final ABP
 
-#Proyecto Final ABP
+Este repositorio contiene el desarrollo correspondiente a evidencias de aprendizajes pertenecientes al trayecto formativo del Módulo Programador, el cual incluye materias de Programacion I y Base de Datos.
 
-Este repositorio contiene el desarrollo correspondiente a evidencias de aprendizaje pertenecientes al trayecto formativo del **Módulo Programador**.
+## Objetivo 
+El proyecto final ABP tiene un propósito que consiste en la implementación de un sistema de automatización personalizada para el manejo de dispositivos. El programa permite registrar dispositivos electrónicos del hogar y programar acciones, tales como encenderlos a una hora determinada, permitiendo simular una funcionalidad de un sistema de hogar inteligente
 
-## Descripción del trabajo
+## Alcance
 
-La evidencia consiste en la implementación de un sistema de automatización personalizada para el manejo de dispositivos. El programa permite registrar dispositivos electrónicos del hogar y programar acciones automáticas, como encenderlos a una hora determinada, simulando una funcionalidad típica de un sistema de hogar inteligente.
+A través de la implementación de clases de dominio, patrones de diseño (DAO), y una base de datos MySQL, se busca aplicar los principios de la programación orientada a objetos (POO) y la conexión de base de datos. Nos centramos en el funcionamiento de la aplicación mediante una interfaz de consola y una base de datos local MySQL.
 
-A partir de la **Evidencia 3**, se incorporan funciones adicionales como:
-- Registro e inicio de sesión con validación de credenciales.
-- Asignación de roles (`admin` y `usuario`).
-- Menús diferenciados según el tipo de usuario.
-- Automatización predefinida ejecutada según el reloj del sistema.
-- Gestión avanzada de usuarios y dispositivos.
+En cuanto al alcance del sistema, se implementan las siguientes funcionalidades principales:
 
+Usuarios
+- Registro e inicio de sesión.
+- Consulta de datos personales.
+- Cambio de roles (por parte del administrador).
 
-El desarrollo está realizado en **Python** y aborda conceptos como:
+Dispositivos
+- Gestión CRUD (crear, leer, actualizar, eliminar).
+- Asociación a cada usuario en específico.
 
--Estructuras de datos, listas, diccionarios
-- Modularización de código
-- Validaciones de entrada
-- Menús interactivos por consola
-- Automatización básica por horario del sistema
-- Roles y permisos diferenciados
+Automatizaciones
+- Configuración de acciones programadas sobre dispositivos.
 
-  Se agrega un nuevo enfoque en Evidencia 5 con el objetivo de incorporar una implementacion con Programacion Orientada a Objetos. 
+# Integrantes del equipo: 
+- Lucas Mariano González. 
+- Lucía Nazarena Gastón.
 
-## Integrantes del grupo
-
-- **Lucas Mariano González** -  
-- **Lucía Nazarena Gastón** - 
 
 
 
