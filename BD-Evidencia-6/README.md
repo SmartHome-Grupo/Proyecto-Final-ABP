@@ -11,7 +11,7 @@ Para esta evidencia utilizamos OneCompiler (MySQL):
 
 1) Abrir el enlace a OneCompiler.
 2) En el editor, eliminar el contenido existente.
-3) Copiar y pegar todo el contenido del archivo script_smart_home.sql.
+3) Copiar y pegar todo el contenido del archivo DML.sql
 4) Ejecutar con el botón Run. 
 
 Esto creará las tablas principales del sistema:
