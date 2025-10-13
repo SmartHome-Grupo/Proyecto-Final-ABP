@@ -9,7 +9,7 @@ class GestorDispositivos:
         return self.d_dao.create_device(Dispositivo(None, nombre, tipo, marca, estado, id_usuario, []))
 
     def editar_dispositivo(self, dispositivo):
-        return self.d_dao.update_device(dispositivo)
+        return self.d_dao.update(dispositivo)
 
     def eliminar_dispositivo(self, id):
         self.d_dao.delete_device(id)

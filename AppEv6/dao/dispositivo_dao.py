@@ -83,7 +83,7 @@ class DispositivoDAO(IDispositivoDAO):
             conn = self._db.conectar()
             cursor = conn.cursor()
             query = "DELETE FROM Dispositivo WHERE id_dispositivo=%s"
-            cursor.execute(query, (id_dispositivo,))
+            cursor.execute(query, (id_dispositivo))
             conn.commit()
         except mysql.connector.Error as err:
             print(f"Error al eliminar dispositivo: {err}")
